@@ -41,7 +41,7 @@ exports = ["ijson>=3"]
 live = ["websockets>=17"]
 # Test runner only: what the runtime-version matrix installs.
 test = [
-  "coverage==7.17.3",
+  "coverage==7.17.5",
   # Parses the operation documents in the selection-invariant tests (SDK_SPEC 1.2); the version the ariadne-codegen
   # environment resolves. Used by tests only, never imported by src/.
   "graphql-core==3.2.14",
