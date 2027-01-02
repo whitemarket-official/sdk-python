@@ -590,6 +590,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -914,6 +915,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -1530,6 +1532,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -1822,6 +1825,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -2056,6 +2060,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -2364,6 +2369,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -2611,6 +2617,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -2906,6 +2913,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -3141,6 +3149,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -3254,6 +3263,7 @@ class GeneratedClient(BaseClient):
               nameHash
               phase
               quantity
+              quantityExchanged
               quantityFailed
               quantityProgress
               quantitySuccess
@@ -3329,6 +3339,7 @@ class GeneratedClient(BaseClient):
               nameHash
               phase
               quantity
+              quantityExchanged
               quantityFailed
               quantityProgress
               quantitySuccess
@@ -3404,6 +3415,7 @@ class GeneratedClient(BaseClient):
               nameHash
               phase
               quantity
+              quantityExchanged
               quantityFailed
               quantityProgress
               quantitySuccess
@@ -3485,6 +3497,7 @@ class GeneratedClient(BaseClient):
               nameHash
               phase
               quantity
+              quantityExchanged
               quantityFailed
               quantityProgress
               quantitySuccess
@@ -3566,6 +3579,7 @@ class GeneratedClient(BaseClient):
               nameHash
               phase
               quantity
+              quantityExchanged
               quantityFailed
               quantityProgress
               quantitySuccess
@@ -3673,7 +3687,7 @@ class GeneratedClient(BaseClient):
         self, proxy: ProxyInput, ttl: Union[Optional[int], UnsetType] = UNSET
     ) -> ProfileSteamProxySet:
         query = gql("""
-            mutation ProfileSteamProxySet($proxy: ProxyInput!, $ttl: Int = null) {
+            mutation ProfileSteamProxySet($proxy: ProxyInput!, $ttl: Int) {
               profile_steam_proxy_set(proxy: $proxy, ttl: $ttl)
             }
             """)
@@ -3726,7 +3740,7 @@ class GeneratedClient(BaseClient):
         ttl: Union[Optional[int], UnsetType] = UNSET,
     ) -> ProfileTokenSet:
         query = gql("""
-            mutation ProfileTokenSet($ownProxyRequired: Boolean = false, $payload: String!, $ttl: Int = null) {
+            mutation ProfileTokenSet($ownProxyRequired: Boolean = false, $payload: String!, $ttl: Int) {
               profile_token_set(
                 ownProxyRequired: $ownProxyRequired
                 payload: $payload
@@ -4185,6 +4199,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -4279,9 +4294,11 @@ class GeneratedClient(BaseClient):
         query = gql("""
             query DealBuyerStatuses($ids: [String!]!) {
               deal_buyer_statuses(ids: $ids) {
+                cancelByBuyerNeedWait
                 cancelReason
                 customId
                 id
+                isCancelByBuyerSupported
                 isTradeProtected
                 settlementTimeAt
                 status
@@ -4945,6 +4962,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -5268,6 +5286,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -5612,6 +5631,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -5937,6 +5957,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -6218,6 +6239,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -6502,6 +6524,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -6815,6 +6838,7 @@ class GeneratedClient(BaseClient):
             }
 
             fragment MarketProductFields on MarketProduct {
+              cleanSlug
               createdAt
               daysOnMarket
               deliveryPromise
@@ -6896,6 +6920,7 @@ class GeneratedClient(BaseClient):
               nameHash
               phase
               quantity
+              quantityExchanged
               quantityFailed
               quantityProgress
               quantitySuccess
@@ -6970,6 +6995,7 @@ class GeneratedClient(BaseClient):
               nameHash
               phase
               quantity
+              quantityExchanged
               quantityFailed
               quantityProgress
               quantitySuccess
@@ -7044,6 +7070,7 @@ class GeneratedClient(BaseClient):
               nameHash
               phase
               quantity
+              quantityExchanged
               quantityFailed
               quantityProgress
               quantitySuccess
@@ -7118,6 +7145,7 @@ class GeneratedClient(BaseClient):
               nameHash
               phase
               quantity
+              quantityExchanged
               quantityFailed
               quantityProgress
               quantitySuccess
@@ -7456,6 +7484,10 @@ class GeneratedClient(BaseClient):
                 status
                 amount {
                   ...MoneyFields
+                }
+                paymentAmount {
+                  currency
+                  value
                 }
                 person {
                   ...PersonPublicFields

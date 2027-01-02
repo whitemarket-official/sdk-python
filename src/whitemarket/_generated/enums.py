@@ -555,6 +555,7 @@ class MarketOrderSortField(UnknownTolerantEnum):
 class MarketOrderStatus(UnknownTolerantEnum):
     ACTIVE = "ACTIVE"
     DELETED = "DELETED"
+    EXCHANGED = "EXCHANGED"
     FULFILLED = "FULFILLED"
     INACTIVE_ACTION_RESTRICTED = "INACTIVE_ACTION_RESTRICTED"
     INACTIVE_EMAIL_EMPTY = "INACTIVE_EMAIL_EMPTY"
@@ -630,6 +631,13 @@ class PaymentProvider(UnknownTolerantEnum):
     WHITEPAY = "WHITEPAY"
     WMDROP = "WMDROP"
     ZEN = "ZEN"
+
+
+class PaymentProviderCurrency(UnknownTolerantEnum):
+    EUR = "EUR"
+    KZT = "KZT"
+    UAH = "UAH"
+    USD = "USD"
 
 
 class PersonDeliveryPromise(UnknownTolerantEnum):
