@@ -17,9 +17,11 @@ class DealBuyerStatuses(BaseModel):
 
 
 class DealBuyerStatusesDealBuyerStatuses(BaseModel):
+    cancel_by_buyer_need_wait: Optional[int]
     cancel_reason: Optional[MarketDealCancelReason]
     custom_id: Optional[str]
     id: str
+    is_cancel_by_buyer_supported: bool
     is_trade_protected: Optional[bool]
     settlement_time_at: Optional[AwareDatetime]
     status: MarketDealStatus

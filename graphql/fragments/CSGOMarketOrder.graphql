@@ -12,6 +12,7 @@ fragment CSGOMarketOrderFields on CSGOMarketOrder {
   nameHash
   phase
   quantity
+  quantityExchanged
   quantityFailed
   quantityProgress
   quantitySuccess

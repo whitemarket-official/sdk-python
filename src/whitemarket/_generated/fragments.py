@@ -106,6 +106,7 @@ class CSGOMarketOrderFields(BaseModel):
     name_hash: str
     phase: Optional[CSGOPhase]
     quantity: int
+    quantity_exchanged: int
     quantity_failed: int
     quantity_progress: int
     quantity_success: int
@@ -233,6 +234,7 @@ class MarketOrderParamValueFields(BaseModel):
 
 
 class MarketProductFields(BaseModel):
+    clean_slug: str
     created_at: AwareDatetime
     days_on_market: str
     delivery_promise: DeliveryPromise
